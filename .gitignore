@@ -1,0 +1,43 @@
+# ---- Android / Gradle build output ----
+*.apk
+*.aar
+*.ap_
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+build/
+.gradle/
+release/
+
+# ---- JVM / app crash logs ----
+hs_err_pid*.log
+replay_pid*.log
+*.hprof
+
+# ---- Local config (machine-specific) ----
+local.properties
+.externalNativeBuild/
+.cxx/
+
+# ---- Android Studio / IntelliJ IDE ----
+.idea/
+*.iml
+*.ipr
+*.iws
+captures/
+.navigation/
+
+# ---- Keystore & signing (never commit) ----
+*.jks
+*.keystore
+keystore.properties
+
+# ---- Firebase secrets ----
+google-services.json
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
