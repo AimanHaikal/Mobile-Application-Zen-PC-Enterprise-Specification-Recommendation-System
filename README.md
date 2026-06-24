@@ -40,16 +40,13 @@ recommended build, and lets store staff keep the component catalog up to date.
 
 ## Screenshots
 
-[Add 2–3 screenshots here — they make the project look real at a glance.]
+| Login | Customer Home | Budget Entry |
+|:---:|:---:|:---:|
+| <img src="screenshots/01-login.png" width="240"> | <img src="screenshots/02-customer-home.png" width="240"> | <img src="screenshots/03-build-budget.png" width="240"> |
 
-```
-/screenshots
-  splash.png
-  build-pc.png
-  staff-catalog.png
-```
-
-Reference them like: `![Build PC](screenshots/build-pc.png)`
+| Generated Build (budget recommendation) | Staff Catalog (admin) |
+|:---:|:---:|
+| <img src="screenshots/04-generated-build.png" width="240"> | <img src="screenshots/05-staff-catalog.png" width="240"> |
 
 ## Getting Started
 
